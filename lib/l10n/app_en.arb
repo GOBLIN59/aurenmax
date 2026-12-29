@@ -1,0 +1,725 @@
+{
+  "@@locale": "en",
+  "languageTitle": "Language",
+  "languageSystem": "Phone language",
+  "languageNote": "The app changes language right away.",
+  "today": "Today",
+  "scan": "Scan",
+  "coach": "Coach",
+  "progress": "Progress",
+  "me": "Me",
+  "scanPlaceholder": "Scan Screen Placeholder",
+  "progressPlaceholder": "Progress Screen Placeholder",
+  "databaseError": "AurenMax could not open its secure database.",
+  "startupError": "AurenMax could not finish starting.",
+  "tryAgain": "Try again",
+  "retry": "Retry",
+  "pageMissing": "Page not found",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "continueLabel": "Continue",
+  "planError": "Your plan could not be loaded.",
+  "earnedXp": "+{xp} XP",
+  "@earnedXp": {
+    "placeholders": {
+      "xp": {
+        "type": "String"
+      }
+    }
+  },
+  "newLevel": "Level {level}!",
+  "@newLevel": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "achievementAward": "Achievement: {title}",
+  "@achievementAward": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "summarySeparator": "  ·  ",
+  "markDone": "Mark done",
+  "markPending": "Mark as not done",
+  "goodMorning": "Good morning",
+  "goodAfternoon": "Good afternoon",
+  "goodEvening": "Good evening",
+  "namedGreeting": "{greeting}, {name}",
+  "@namedGreeting": {
+    "placeholders": {
+      "greeting": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "planCounts": "{done} of {total} done",
+  "@planCounts": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "planComplete": "All done for today. Nice work.",
+  "taskDetailsHint": "Tap a task to see why it matters.",
+  "taskUnavailable": "Task details unavailable",
+  "streakDays": "{days, plural, other{{number} day streak}}",
+  "@streakDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "xpProgress": "XP {current} / {target} · Level {level}",
+  "@xpProgress": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "achievements": "Achievements",
+  "achievementsUnlockedCount": "{unlocked} of {total} unlocked",
+  "@achievementsUnlockedCount": {
+    "placeholders": {
+      "unlocked": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "achievementsEmpty": "Complete a habit to start unlocking badges.",
+  "water": "Water",
+  "waterCount": "{amount} / {goal} ml",
+  "@waterCount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "addWater": "+ {amount} ml",
+  "@addWater": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "undo": "Undo",
+  "week": "This week",
+  "waterGoal": "Daily goal: {goal} ml",
+  "@waterGoal": {
+    "placeholders": {
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "lowerGoal": "Lower goal",
+  "raiseGoal": "Raise goal",
+  "sleep": "Sleep",
+  "bedtime": "Bedtime {time}",
+  "@bedtime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "wake": "Wake {time}",
+  "@wake": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sleepQuality": "How did you sleep? (optional)",
+  "saveSleep": "Save sleep",
+  "sleepSaved": "Sleep saved",
+  "sleepTimesError": "Check your times",
+  "welcome": "Welcome to AurenMax",
+  "welcomeBody": "Your private self-improvement coach. Your data stays on your phone, encrypted. For adults (18+) only.",
+  "getStarted": "Get started",
+  "birthYear": "Birth year",
+  "consentTitle": "Before we start",
+  "consentInstructions": "Please read and accept all three.",
+  "consentPrivacy": "My stored data stays encrypted on this phone. In a development build, coach messages can be sent to a developer’s local AI model.",
+  "consentMedical": "AurenMax is not a medical service. It does not diagnose or treat anything.",
+  "consentEstimates": "Scores and AI results are rough estimates, not facts.",
+  "onboardingSaveError": "We couldn’t save your setup. Your entries are still here. Try again.",
+  "consentMissing": "Please accept all three consents.",
+  "aboutYou": "About you",
+  "profileOptional": "Optional. You can change all of this later.",
+  "finish": "Finish",
+  "nickname": "Nickname",
+  "chooseGoals": "What do you want to work on?",
+  "skin": "Skin",
+  "hair": "Hair",
+  "grooming": "Grooming",
+  "fitness": "Fitness",
+  "confidence": "Confidence",
+  "adultsOnly": "AurenMax is 18+ only",
+  "underAgeBody": "You must be 18 or older to use this app. Nothing was saved.",
+  "coachSleepPrompt": "How can I sleep better?",
+  "coachWaterPrompt": "Help me drink more water",
+  "coachMorningPrompt": "A simple morning routine",
+  "coachUnavailable": "Can't reach the AI model. Check that it is running.",
+  "coachModelMissing": "The AI model isn't installed.",
+  "coachTimeout": "The coach took too long.",
+  "coachBadResponse": "Something went wrong with the reply.",
+  "deleteChatTitle": "Delete this chat?",
+  "deleteChatBody": "This deletes all messages and their derived Coach safety signals from this phone.",
+  "yourCoach": "Your coach",
+  "coachTopics": "Ask about sleep, water, routines or habits.",
+  "coachNotEnabled": "The coach isn't available in this version yet.",
+  "thinking": "Thinking...",
+  "deleteChat": "Delete chat",
+  "noReply": "No reply yet.",
+  "coachDarijaUnclear": "I’m not sure I understood your Darija in Latin letters. Could you rephrase it in English, French, or Arabic script? Those are better supported.",
+  "coachNextStepQuestion": "What’s the main thing getting in the way right now?",
+  "coachDisclaimer": "AI can be wrong. Not medical advice.",
+  "coachMessage": "Message your coach",
+  "stop": "Stop",
+  "send": "Send",
+  "crisisReply": "I'm glad you said something, and I'm sorry it feels this heavy. I'm an app, so I can't help in an emergency. Please contact your local emergency number or a doctor now, and tell someone you trust so you are not alone with this. If you might act on these thoughts, go to the nearest emergency department.",
+  "dailyPlan": "Daily plan",
+  "reminderWater": "Water break",
+  "reminderSleep": "Wind down",
+  "reminderLimit": "You can have at most {count} reminders a day.",
+  "@reminderLimit": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderTooClose": "{name} is inside or too close to your quiet hours. Leave more than one hour before they start.",
+  "@reminderTooClose": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationPermission": "Allow notifications?",
+  "notificationPrimer": "AurenMax sends at most {count} gentle reminders a day, planned outside your quiet hours. You can turn them off any time.",
+  "@notificationPrimer": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "notNow": "Not now",
+  "allow": "Allow",
+  "notificationsOff": "Notifications are off for AurenMax. Turn them on in Android settings, then try again.",
+  "reminders": "Reminders",
+  "reminderSummary": "At most {count} a day. Android may delay reminders, and the app skips late reminders during quiet hours.",
+  "@reminderSummary": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "quietHours": "Quiet hours",
+  "quietFrom": "From {time}",
+  "@quietFrom": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "quietTo": "To {time}",
+  "@quietTo": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "planNotificationTitle": "Your plan for today",
+  "planNotificationBody": "Open AurenMax to see today's small steps.",
+  "waterNotificationBody": "A glass of water now keeps today's goal easy.",
+  "sleepNotificationBody": "A good moment to start winding down for tonight.",
+  "reminderChannelDescription": "Gentle daily reminders from AurenMax",
+  "taskWaterTitle": "Drink water through the day",
+  "taskWaterWhy": "Keep a bottle nearby and sip regularly. Easy habit, big payoff.",
+  "taskSkinMorningTitle": "Morning skin routine",
+  "taskSkinMorningWhy": "Cleanse and moisturize. A simple routine done daily beats a complicated one done rarely.",
+  "taskSkinEveningTitle": "Evening skin routine",
+  "taskSkinEveningWhy": "Wash off the day before bed. Keep it simple and consistent.",
+  "taskSkinSunscreenTitle": "Apply sunscreen",
+  "taskSkinSunscreenWhy": "Daily sun protection is a basic habit for healthy-looking skin.",
+  "taskHairScalpTitle": "2-minute scalp massage",
+  "taskHairScalpWhy": "A tiny habit that helps you stay consistent with hair care.",
+  "taskHairStyleTitle": "Style your hair on purpose",
+  "taskHairStyleWhy": "Take two minutes to style it before you leave the house.",
+  "taskGroomingCheckTitle": "5-minute grooming check",
+  "taskGroomingCheckWhy": "Nails, beard or face, eyebrows. Small details are noticed.",
+  "taskGroomingTeethTitle": "Brush and floss",
+  "taskGroomingTeethWhy": "Oral care is the easiest grooming win.",
+  "taskFitnessWalkTitle": "20-minute walk",
+  "taskFitnessWalkWhy": "Light movement every day adds up over weeks.",
+  "taskFitnessPostureTitle": "10-minute posture routine",
+  "taskFitnessPostureWhy": "Stretch your chest and strengthen your upper back.",
+  "taskFitnessStrengthTitle": "15-minute bodyweight workout",
+  "taskFitnessStrengthWhy": "Short sessions you actually do beat long ones you skip.",
+  "taskSleepScreensOffTitle": "Screens off 30 minutes before bed",
+  "taskSleepScreensOffWhy": "A calm wind-down makes it easier to fall asleep.",
+  "taskSleepFixedTimeTitle": "Go to bed at your set time",
+  "taskSleepFixedTimeWhy": "A regular schedule is the base of good sleep.",
+  "taskConfidenceWinTitle": "Write down one thing you did well",
+  "taskConfidenceWinWhy": "Noticing your wins builds confidence step by step.",
+  "taskConfidenceStretchTitle": "Do one small thing outside your comfort zone",
+  "taskConfidenceStretchWhy": "Small brave actions grow into real confidence.",
+  "achievementFirstStepTitle": "First step",
+  "achievementFirstStepWhy": "Complete your first task.",
+  "achievementStreak3Title": "3-day streak",
+  "achievementStreak3Why": "Be active 3 days in a row.",
+  "achievementStreak7Title": "7-day streak",
+  "achievementStreak7Why": "Be active 7 days in a row.",
+  "achievementStreak30Title": "30-day streak",
+  "achievementStreak30Why": "Be active 30 days in a row.",
+  "achievementTasks10Title": "10 tasks",
+  "achievementTasks10Why": "Complete 10 tasks.",
+  "achievementTasks50Title": "50 tasks",
+  "achievementTasks50Why": "Complete 50 tasks.",
+  "achievementPerfectDayTitle": "Perfect day",
+  "achievementPerfectDayWhy": "Complete every task of a day.",
+  "achievementLevel5Title": "Level 5",
+  "achievementLevel5Why": "Reach level 5.",
+  "previewTheme": "Theme Preview",
+  "previewTypography": "Typography",
+  "previewH1": "H1 (28px)",
+  "previewCoach": "AurenMax Coach",
+  "previewH2": "H2 (20px)",
+  "previewFocus": "Your Daily Focus",
+  "previewLarge": "Body Large (16px)",
+  "previewReading": "This is how the primary reading text looks in the app.",
+  "previewMedium": "Body Medium (14px)",
+  "previewSecondary": "Secondary text used for hints and descriptions.",
+  "previewSmall": "Label Small (12px)",
+  "previewMetric": "METRIC LABEL",
+  "previewColors": "Colors",
+  "previewAccent": "Accent (Electric Violet)",
+  "previewBackground": "Background",
+  "previewSurface": "Surface",
+  "previewVariant": "Surface Variant",
+  "previewSuccess": "Success",
+  "previewWarning": "Warning",
+  "previewError": "Error",
+  "previewComponents": "Components",
+  "previewCard": "Card Component",
+  "previewCorners": "Using surface color and 24px corners.",
+  "previewAction": "Primary Action Button",
+  "birthDateTitle": "What is your date of birth?",
+  "birthDateBody": "AurenMax is for people 18 and older. We check your full date and store only the year and your adult confirmation.",
+  "birthDateRecheck": "Confirm your date of birth to continue using your existing profile.",
+  "birthMonth": "Month",
+  "birthDay": "Day",
+  "invalidBirthDate": "Enter a valid birth date.",
+  "retryBirthDate": "Entered the wrong date?",
+  "resetData": "Erase local data",
+  "resetTitle": "Permanently erase local data?",
+  "resetBody": "This erases your profile, plans, chat, coach memories, trackers, scans, photos, wellbeing data and settings on this phone. You will start over. This cannot be undone.",
+  "resetFailed": "The reset could not finish. Try again.",
+  "coachAdultOnly": "AurenMax is for adults. You can talk with a trusted adult if you need support.",
+  "coachRestrictive": "I can help with everyday habits. For worries about food, weight or exercise, a qualified professional can offer support tailored to you.",
+  "coachAppearance": "I can help you build a routine that feels manageable. If how you feel about your appearance is weighing on you, consider talking with someone you trust.",
+  "coachMedical": "A healthcare professional can help you assess symptoms or decide on treatment.",
+  "coachRanking": "I can suggest a grooming or confidence habit. Your appearance doesn’t need a score.",
+  "coachSafetyFallback": "I can help with everyday routines and habits. What would you like to work on?",
+  "coachMemory": "Coach memory",
+  "memoryIntro": "Add goals, routines or preferences by hand. Keep health details out of memory.",
+  "memoryShareNote": "Enabled memories may be sent to the local AI model in a development build.",
+  "memoryEmpty": "No memories yet.",
+  "memoryAdd": "Add memory",
+  "memoryEdit": "Edit memory",
+  "memoryDelete": "Delete memory",
+  "memoryDeleteAll": "Delete all memories",
+  "memoryDeleteQuestion": "Permanently delete this memory?",
+  "memoryDeleteAllQuestion": "Permanently delete all coach memories?",
+  "memoryText": "Memory",
+  "memoryCategory": "Category",
+  "memoryGoal": "Goal",
+  "memoryRoutine": "Routine",
+  "memoryPreference": "Preference",
+  "memoryUse": "Use with AI",
+  "memoryEnabled": "Used with AI",
+  "memoryDisabled": "Local only",
+  "save": "Save",
+  "memoryBlank": "Enter a memory.",
+  "memoryTooLong": "Use up to {limit} characters.",
+  "@memoryTooLong": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "memoryAtLimit": "You can keep up to {limit} memories.",
+  "@memoryAtLimit": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "memorySensitive": "Choose an everyday goal, routine or preference without sensitive details.",
+  "memoryFailure": "The memory change could not be completed.",
+  "memoryLoadFailed": "Coach memory could not be loaded.",
+  "scanStart": "Start a face scan",
+  "scanIntro": "Take a front photo and one turned to the side. We check each photo before estimating facial proportions.",
+  "scanLocalOnly": "AurenMax processes photos on this device. If you save them, they stay here, encrypted, until you delete them.",
+  "scanCooldown": "One saved scan every 24 hours. You can revisit your last scan in the meantime.",
+  "scanOpenCamera": "Open camera",
+  "scanPermissionDenied": "Allow camera access in Android settings to take a scan.",
+  "scanUnsupported": "The front camera or face analysis is unavailable on this device.",
+  "scanFrontTitle": "Front photo",
+  "scanFrontHint": "Look straight at the camera. Keep your head level and your face inside the guide.",
+  "scanSideTitle": "Side-angle photo",
+  "scanSideHint": "Turn your head partway to either side. Keep your chin level and your face inside the guide.",
+  "scanTakePhoto": "Take photo",
+  "scanReview": "Review both photos",
+  "scanSave": "Save encrypted photos",
+  "scanRetake": "Retake both photos",
+  "scanLatest": "Latest face scan",
+  "scanDelete": "Delete scan",
+  "scanDeleteBody": "Permanently delete both photos and the measurements from this scan?",
+  "scanStorageError": "We couldn’t access the encrypted scan. Please try again.",
+  "scanNotReady": "Wait for the camera preview, then try again.",
+  "scanCaptureError": "We couldn’t check this photo. Try again.",
+  "scanCameraBusy": "The camera is in use. Close other camera apps and retry.",
+  "scanCameraDisabled": "Camera access is off. Turn it on in Android settings and retry.",
+  "scanCameraTimeout": "The camera preview didn’t start in time. Retry to restart the camera.",
+  "scanCameraFailed": "The front camera couldn’t start. Check camera access and retry.",
+  "scanAnalysisError": "Face analysis couldn’t start. Take the photo again.",
+  "scanNoFace": "Move into the guide so the camera can see your face.",
+  "scanManyFaces": "Keep only your face in the frame.",
+  "scanTooFar": "Move the camera a little closer.",
+  "scanTooNear": "Move the camera a little farther away.",
+  "scanCenter": "Center your whole face inside the guide.",
+  "scanPose": "Adjust your head position as shown above.",
+  "scanDark": "Face a brighter, even light.",
+  "scanBright": "Move away from glare or use softer light.",
+  "scanBlur": "Hold still, let the camera focus, and try again.",
+  "scanLandmarks": "We couldn’t measure the outline reliably. Uncover your face and take another photo.",
+  "appearanceReport": "Appearance report",
+  "appearanceShapeEstimate": "Estimated face shape",
+  "scanCaptureTimeout": "This photo took too long. Tap Retry to restart the camera.",
+  "appearanceFour": "4 of 4 measures",
+  "appearanceThree": "3 of 4 measures",
+  "appearanceRatio": "Face ratio",
+  "appearanceMultiplier": "{ratio}×",
+  "@appearanceMultiplier": {
+    "placeholders": {
+      "ratio": { "type": "String" }
+    }
+  },
+  "appearanceRatioHint": "Height compared to width",
+  "appearanceSpacing": "Eye spacing",
+  "appearanceSpacingHint": "Centre to centre, as a share of face width",
+  "appearanceSides": "Side difference",
+  "appearanceSidesHint": "How much left and right widths differ",
+  "appearanceLower": "Lower width",
+  "appearanceLowerHint": "Width near the jaw compared to the cheeks",
+  "appearanceMissing": "Not saved",
+  "appearanceStyles": "Styles to try",
+  "appearanceHome": "At home",
+  "appearanceSalon": "At the salon",
+  "appearancePart": "Soft side part",
+  "appearanceVolume": "Fuller sides",
+  "appearanceTaper": "Textured taper",
+  "appearanceRounded": "Rounded beard",
+  "appearanceStubble": "Light stubble",
+  "appearanceBoxed": "Short boxed beard",
+  "appearanceClean": "No beard",
+  "appearanceRoundFrames": "Round frames",
+  "appearanceWideFrames": "Wide frames",
+  "appearanceSlimFrames": "Slim rectangles",
+  "appearanceNoFrames": "No glasses",
+  "appearanceSalonPart": "Ask for soft layers around a side part.",
+  "appearanceSalonVolume": "Ask to keep volume at the sides and less height on top.",
+  "appearanceSalonTaper": "Show the taper and ask to keep texture on top.",
+  "faceShapeOval": "Oval",
+  "faceShapeRound": "Round",
+  "faceShapeSquare": "Square",
+  "faceShapeOblong": "Oblong",
+  "faceShapeHeart": "Heart-shaped",
+  "faceShapeDiamond": "Diamond-shaped",
+  "faceShapeUncertain": "No clear match",
+  "appearanceUncertainty": "Pose, expression and distance can change these estimates. Small differences between sides are common.",
+  "appearanceReportBasis": "This report describes one saved photo. It is not a rating, diagnosis or attractiveness score.",
+  "appearanceMeasureHint": "We compare both sides at five heights, using the midpoint between the eyes. Each difference is relative to the width at that height.",
+  "appearanceSuggestionNote": "Starting ideas only. Tap a style to change it for this visit.",
+  "appearanceGeometry": "View details",
+  "appearanceHeightRatio": "Face height ÷ width",
+  "appearanceEyeSpacing": "Eye spacing as a share of face width",
+  "appearanceSideDifference": "Width difference across the midline",
+  "appearanceEyeCenters": "Eye-centre distance as a share of midface width",
+  "appearanceLowerContour": "Lower contour width as a share of midface width",
+  "appearanceBrowNoseSpan": "Brow line to nose base",
+  "appearanceNoseChinSpan": "Nose base to chin",
+  "appearanceVerticalBasis": "These spans divide the brow-to-chin height. The hairline is outside the measurement.",
+  "appearanceCoverageFull": "Landmarks available: contour, eyes, brow line and nose base.",
+  "appearanceCoveragePartial": "The contour and eyes were available. The vertical spans could not be measured.",
+  "appearanceLegacyGeometry": "This older report uses one reference width for all five side comparisons. New scans use the width at each height.",
+  "appearanceSkinPlan": "Repeat one skincare step you already tolerate.",
+  "appearanceOpenRoutine": "Open skincare routine",
+  "appearanceHair": "Hairstyle",
+  "appearanceBeard": "Beard",
+  "appearanceGlasses": "Glasses",
+  "appearanceGrooming": "Grooming",
+  "appearanceHairSoft": "Sweep damp hair to one side and let it dry.",
+  "appearanceHairWidth": "Lift the sides with your fingers as your hair dries.",
+  "appearanceHairAngles": "Shape the top with your fingers and smooth the sides.",
+  "appearanceBeardSoft": "Comb your beard down and round the corners.",
+  "appearanceBeardWidth": "Use the same short guard on cheeks and chin.",
+  "appearanceBeardAngles": "Keep the chin short and square off the edges.",
+  "appearanceGlassesSoft": "Smile in round frames to check they clear your cheeks.",
+  "appearanceGlassesWidth": "Try wide frames and check for pressure at the temples.",
+  "appearanceGlassesAngles": "Try slim frames and check that the bridge stays put.",
+  "appearancePlan": "Your next 3 steps",
+  "appearancePlanAdvice": "Check the look in daylight before deciding.",
+  "progressWeek": "Last 7 days",
+  "progressMonth": "Last 30 days",
+  "progressCompleted": "Habits completed",
+  "progressPlanned": "Habits planned",
+  "progressActiveDays": "Days you completed a habit",
+  "progressNoHabits": "Complete a habit in Today to start your progress report.",
+  "progressNextFocus": "Pick one habit to repeat at a regular time this week.",
+  "photoTimeline": "Private photo timeline",
+  "photoLoadOlder": "Load older scans",
+  "photoTimelineIntro": "Open a saved scan or choose two dates to compare the front photos.",
+  "photoTimelineEmpty": "Saved scans will appear here.",
+  "photoOpenScan": "Open report",
+  "photoCompare": "Compare photos",
+  "photoSelectPair": "Choose an earlier and a later scan.",
+  "photoEarlier": "Earlier scan",
+  "photoLater": "Later scan",
+  "photoCompareHint": "Move the slider to reveal each photo. Different lighting, expressions and angles can change what you see.",
+  "routineTitle": "Skin routines",
+  "routineIntro": "Choose a few steps you can repeat. Follow product labels and stop using anything that irritates your skin.",
+  "routineMorning": "Morning",
+  "routineEvening": "Evening",
+  "routineCleanse": "Gentle cleansing",
+  "routineMoisturize": "Moisturize",
+  "routineSun": "Apply sunscreen as directed",
+  "routineFinish": "Mark routine done",
+  "routineDoneToday": "Done for today",
+  "routineError": "We couldn’t update your routine. Try again.",
+  "skinObservationTitle": "Skin appearance notes",
+  "skinObservationHint": "Record what you notice in similar lighting. This personal check-in is subjective and varies with lighting and products.",
+  "skinAppearanceSame": "Looks similar to usual",
+  "skinAppearanceDry": "Looks drier",
+  "skinAppearanceShiny": "Looks shinier",
+  "skinAppearanceUneven": "Tone looks less even",
+  "skinAppearanceUnsure": "Hard to tell",
+  "skinObservationDelete": "Remove today’s note",
+  "skinRecentObservations": "Recent appearance notes",
+  "aurenScore": "Auren Score",
+  "aurenScoreHint": "Based on habit completion over the last 28 days.",
+  "aurenScoreHabitOnly": "Habit-only: scans, photos and appearance notes never change this score.",
+  "habitRankBronze": "Bronze",
+  "habitRankSilver": "Silver",
+  "habitRankGold": "Gold",
+  "habitRankPlatinum": "Platinum",
+  "habitRankDiamond": "Diamond",
+  "habitRankMaster": "Master",
+  "dailyHabitChallenge": "Daily challenge",
+  "dailyHabitChallengeHint": "Complete one habit from today’s plan.",
+  "weeklyHabitChallenge": "Weekly challenge",
+  "weeklyHabitChallengeHint": "Complete a habit on three different days this week.",
+  "seasonHabitChallenge": "Monthly season",
+  "seasonHabitChallengeHint": "Complete a habit on twelve different days this month.",
+  "challengeComplete": "Complete",
+  "shareHabitCard": "Share progress card",
+  "shareHabitError": "Couldn’t share the card on this device.",
+  "shareHabitPreviewHint": "This card includes your habit score and rank. It leaves out your name, photos and measurements.",
+  "profileCustomize": "Customize profile",
+  "profileAvatar": "Choose an avatar",
+  "profileAvatarStar": "Star",
+  "profileAvatarMoon": "Moon",
+  "profileAvatarLeaf": "Leaf",
+  "profileAvatarPeak": "Mountain",
+  "profileSaveError": "Couldn’t save your profile. Try again.",
+  "premiumTitle": "AurenMax Premium",
+  "premiumPreview": "Preview plans",
+  "premiumPreviewNote": "This is a preview. Purchases and subscriptions are unavailable here.",
+  "premiumCurrent": "Your current plan",
+  "premiumFree": "Free",
+  "premiumTier": "Premium",
+  "premiumFreeHabits": "Daily habits, routines and challenges",
+  "premiumFreePhotos": "Private face scans, style advice and photo comparison",
+  "premiumFreeControl": "Local storage and photo deletion",
+  "premiumPlanned": "Planned Premium features",
+  "premiumPlannedUnavailable": "Not available in this build",
+  "premiumMoreStyle": "More styling options and exportable reports",
+  "premiumDeepCoach": "Optional extended coaching with your consent",
+  "premiumNoAccount": "The current app works without an account.",
+  "premiumBack": "Back to AurenMax",
+  "wellbeingResources": "Wellbeing support",
+  "wellbeingResourcesHint": "Local support for difficult moments.",
+  "wellbeingIntro": "Everyone goes through hard times. You deserve support without judgement.",
+  "wellbeingEmergencyTitle": "If it is an emergency",
+  "wellbeingEmergencyBody": "If you might hurt yourself or someone else, call your local emergency number now or go to the nearest emergency department. Stay with someone you trust.",
+  "wellbeingTrustedTitle": "Someone you trust",
+  "wellbeingTrustedBody": "Saying it out loud can make the load lighter. Consider talking to a friend, family member or someone you trust.",
+  "wellbeingProfessionalTitle": "Professional support",
+  "wellbeingProfessionalBody": "A doctor, psychologist or qualified counsellor can help. AurenMax does not replace medical or mental-health care.",
+  "wellbeingFoodTitle": "Food and body image",
+  "wellbeingFoodBody": "If thoughts about food, weight or appearance take up a lot of your day, a qualified professional can support you. Avoid extreme diets and do not blame yourself.",
+  "wellbeingEverydayTitle": "Small steps today",
+  "wellbeingEverydayBody": "Try to sleep, eat regularly and move a little. A pause now is better than another scan or measurement.",
+  "wellbeingResourcesNote": "This screen offers general support, not a diagnosis or treatment. The app does not send this information anywhere.",
+  "wellbeingCheckInTitle": "Let’s pause for a moment",
+  "wellbeingCheckInBody": "You have tried to scan several times today. Another result will not help right now. Take a break and come back tomorrow if you still want to.",
+  "wellbeingLearnMore": "Get support",
+  "wellbeingImOkay": "I’m okay",
+  "wellbeingHistoryTitle": "Wellbeing history",
+  "wellbeingHistoryBody": "Signals from repeated scans or difficult coach messages stay on this device. You can delete them at any time.",
+  "wellbeingRetentionNote": "Scan attempts and check-ins expire after 24 hours. Coach safety signals expire after 7 days. The app clears expired data at startup and on return.",
+  "wellbeingDeleteHistory": "Delete wellbeing history",
+  "wellbeingDeleteHistoryConfirm": "Delete wellbeing signals and scan attempt times? To delete messages, use Clear chat in Coach. The scan cooldown uses the time of the last saved scan.",
+  "wellbeingDeleteHistoryDone": "Wellbeing history deleted.",
+  "wellbeingDeleteHistoryError": "Couldn’t delete wellbeing history. Try again.",
+  "coachDistress": "Thank you for saying that. What you feel matters, and you do not have to carry it alone. If it feels too heavy, talk to someone you trust or a professional. If you think about hurting yourself, contact your local emergency services.",
+  "remindersPaused": "Some saved reminders are paused. Change their times or turn them off to clear this message.",
+  "reminderScheduleError": "Couldn’t update notifications. Reopen the app or try changing the reminder again.",
+  "tabHome": "Home",
+  "tabProfile": "Profile",
+  "backLabel": "Back",
+  "stepOf": "Step {step} of {total}",
+  "@stepOf": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "onboardingPrivateTitle": "Private by design",
+  "onboardingPrivateBody": "Plans, scans and photos stay encrypted on your phone.",
+  "onboardingHabitsTitle": "Simple daily habits",
+  "onboardingHabitsBody": "One short plan, water and sleep, and a streak you can keep.",
+  "onboardingProgressTitle": "See your progress",
+  "onboardingProgressBody": "XP, habit ranks and private scan reports without pressure.",
+  "profileEdit": "Edit profile",
+  "profileBanner": "Choose a banner",
+  "profileAvatarFlame": "Flame",
+  "profileAvatarCrown": "Crown",
+  "profileBannerAurora": "Aurora",
+  "profileBannerEmber": "Ember",
+  "profileBannerTide": "Tide",
+  "profileBannerMidnight": "Midnight",
+  "profileLevel": "Level {level}",
+  "profileLevelLabel": "Level",
+  "@profileLevel": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "profileTotalXp": "Total XP",
+  "profileRank": "Current rank",
+  "profileStreak": "Streak",
+  "rankProgression": "Rank progression",
+  "lifetimeRank": "Lifetime habit rank",
+  "rankLoadError": "Your rank could not be loaded.",
+  "rankProgressionHint": "Each day you earn task XP counts once toward your lifetime rank. Scans and appearance never affect it.",
+  "rankLegend": "Legend",
+  "rankNext": "Next: {rank}",
+  "@rankNext": {
+    "placeholders": {
+      "rank": {
+        "type": "String"
+      }
+    }
+  },
+  "rankCredits": "Task XP {xp} · Credited days {days}",
+  "@rankCredits": {
+    "placeholders": {
+      "xp": { "type": "String" },
+      "days": { "type": "String" }
+    }
+  },
+  "rankNextRequirement": "Requires {xp} XP and {days} credited days",
+  "@rankNextRequirement": {
+    "placeholders": {
+      "xp": { "type": "String" },
+      "days": { "type": "String" }
+    }
+  },
+  "rankRemaining": "XP left {xp} · Days left {days}",
+  "@rankRemaining": {
+    "placeholders": {
+      "xp": { "type": "String" },
+      "days": { "type": "String" }
+    }
+  },
+  "rankTop": "Top rank reached.",
+  "achievementsLocked": "Locked",
+  "achievementsUnlocked": "Unlocked",
+  "achievementsShowAll": "See all",
+  "profileMembership": "Membership",
+  "profileFreePlanHint": "All core features are included offline, with no account.",
+  "profileSettings": "Settings",
+  "profilePrivacy": "Privacy and data",
+  "profilePrivacyLocal": "Your profile, plans, scans, chat and wellbeing signals stay encrypted on this phone. There is no account or cloud sync.",
+  "profileDailyCare": "Daily care",
+  "communityEntry": "Community & challenges",
+  "communityEntryHint": "Local challenges, leaderboards and profile previews",
+  "communityTitle": "Community",
+  "communityIntro": "Local challenges and honest previews. Online features are not connected in this build.",
+  "communityPreview": "Preview",
+  "communityUnavailable": "Unavailable",
+  "communityNotConnected": "Not connected",
+  "leaderboardGlobalTitle": "Global XP leaderboard",
+  "leaderboardGlobalHint": "Planned for opt-in members ranked by verified habit XP.",
+  "leaderboardWeeklyTitle": "Weekly leaderboard",
+  "leaderboardWeeklyHint": "This device counts task XP from Monday to Sunday in local time. A future online leaderboard would use server-verified XP and UTC weeks.",
+  "leaderboardUnavailable": "No accounts or online service are connected, so no other members are shown here.",
+  "leaderboardYourTotalXp": "Your XP on this device",
+  "leaderboardYourWeekXp": "Your local weekly XP",
+  "weeklyChallengesTitle": "Weekly challenges",
+  "weeklyChallengesHint": "Real progress from your habits on this phone.",
+  "publicProfilePreviewTitle": "Public profile preview",
+  "publicProfilePreviewNote": "Preview on this device only. Public profiles and online sharing are not available yet, and nothing leaves your phone.",
+  "publicProfileNameFallback": "AurenMax member",
+  "appearanceRankTitle": "Appearance Rank",
+  "appearanceRankNote": "Concept preview only. AurenMax does not rate attractiveness or rank people by appearance. This feature is unavailable, and habit ranks never use scans or photos.",
+  "appearanceRankConcept": "Concept"
+}
